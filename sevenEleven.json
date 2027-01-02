@@ -1,1 +1,530 @@
-[]
+[
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/hokkaido/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/hokkaido/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/hokkaido/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2027.01.01"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042710/hokkaido/",
+        "product_name": "６品目の海鮮巻４巻",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042710/9D0C63C9057C66640781C2658DC642A7.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/054066/hokkaido/",
+        "product_name": "ハムカツたまごサンド",
+        "product_price": 353,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/054066/5F05033C7771DF1DD0CAF2C8CEF1F707.jpg",
+        "product_date": "2026.12.30"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/054174/hokkaido/",
+        "product_name": "ミニロール　たまご＆ハムチーズ",
+        "product_price": 300,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/054174/229E7795AD5BB30009B054C18FDBA345.jpg",
+        "product_date": "2026.12.30"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/092196/hokkaido/",
+        "product_name": "大盛り！コク旨背脂の豚骨醤油ラーメン",
+        "product_price": 799,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/092196/03ACC31F72C354A32B94E01603F513AB.jpg",
+        "product_date": "2026.12.30"
+      }
+    ],
+    "prefecture_name": "北海道"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/tohoku/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/tohoku/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/tohoku/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2026.12.31"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/tohoku/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290078/tohoku/",
+        "product_name": "７プレミアム　ポテトチーズパン　２個入",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290078/1D1957E9BE50BC41411054FB99153A47.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/300498/tohoku/",
+        "product_name": "７Ｐじゃがチーズもっち",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/300498/C347C2B3BA7F5F90825E23E18893F8F7.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/112263/tohoku/",
+        "product_name": "苺ソースとホイップのスコップケーキ",
+        "product_price": 378,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/112263/0AEFA84E0661E1EFECA8122D3E04210F.jpg",
+        "product_date": "2026.12.29"
+      }
+    ],
+    "prefecture_name": "東北"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/kanto/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043043/kanto/",
+        "product_name": "新潟県産コシヒカリおむすび　炭火焼さば",
+        "product_price": 267,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043043/354CCEF815DC95616987FAF95F3F3834.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043069/kanto/",
+        "product_name": "やみつきにんにく醤油唐揚げ弁当",
+        "product_price": 699,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043069/A2CA262FA681D2ECD75FF910F2423FE7.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/kanto/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/kanto/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2026.12.31"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/kanto/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290078/kanto/",
+        "product_name": "７プレミアム　ポテトチーズパン　２個入",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290078/1D1957E9BE50BC41411054FB99153A47.jpg",
+        "product_date": "2026.12.29"
+      }
+    ],
+    "prefecture_name": "関東"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/koshinetsu/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043062/koshinetsu/",
+        "product_name": "手巻おにぎり　豚味噌焼き　越後味噌使用",
+        "product_price": 213,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043062/39B19347A4253DB0631214609EF0A266.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043114/koshinetsu/",
+        "product_name": "手巻おにぎり　焼たらこ",
+        "product_price": 235,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043114/04269AB966AA87A001E256F8B7683871.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042967/koshinetsu/",
+        "product_name": "コク旨チャーハンおむすび",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042967/A08C6B70375241518F02F9CE5CD2C757.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/041591/koshinetsu/",
+        "product_name": "鶏そぼろおむすび",
+        "product_price": 159,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/041591/06DF3B9EFE1B1AC4C1849F53B90D4705.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/koshinetsu/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/koshinetsu/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2027.01.01"
+      }
+    ],
+    "prefecture_name": "甲信越"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/hokuriku/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042969/hokuriku/",
+        "product_name": "手巻おにぎり　豚味噌焼き　加賀みそ使用",
+        "product_price": 213,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042969/9C78CEA4E95AE7BD104D1E76D1F82B1B.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/hokuriku/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/hokuriku/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2027.01.01"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/hokuriku/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290078/hokuriku/",
+        "product_name": "７プレミアム　ポテトチーズパン　２個入",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290078/1D1957E9BE50BC41411054FB99153A47.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/300498/hokuriku/",
+        "product_name": "７Ｐじゃがチーズもっち",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/300498/C347C2B3BA7F5F90825E23E18893F8F7.jpg",
+        "product_date": "2026.12.29"
+      }
+    ],
+    "prefecture_name": "北陸"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/tokai/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/040139/tokai/",
+        "product_name": "豚焼肉弁当（唐辛子マヨネーズ）",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/040139/1830E101C7CF970AE0295FCBA0169636.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/tokai/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/tokai/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2026.12.31"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/054218/tokai/",
+        "product_name": "フルーツサンド　静岡県産紅ほっぺ苺使用",
+        "product_price": 550,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/054218/1740E8E6B7F5ACE220052C897F8685CF.jpg",
+        "product_date": "2026.12.30"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/054217/tokai/",
+        "product_name": "スピナッチサンド",
+        "product_price": 429,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/054217/A6E9897F48819588C54ACAE4D05566EB.jpg",
+        "product_date": "2027.01.04"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/tokai/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      }
+    ],
+    "prefecture_name": "東海"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/kinki/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/kinki/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/kinki/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2026.12.31"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/kinki/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290078/kinki/",
+        "product_name": "７プレミアム　ポテトチーズパン　２個入",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290078/1D1957E9BE50BC41411054FB99153A47.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/300498/kinki/",
+        "product_name": "７Ｐじゃがチーズもっち",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/300498/C347C2B3BA7F5F90825E23E18893F8F7.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/115704/kinki/",
+        "product_name": "プリンケーキ",
+        "product_price": 388,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/115704/DDFCE48D1BC28B22FE9011C53C982202.jpg",
+        "product_date": "2026.12.30"
+      }
+    ],
+    "prefecture_name": "近畿"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/chugoku/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/chugoku/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/chugoku/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2026.12.31"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/chugoku/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100363/chugoku/",
+        "product_name": "海老のトマトクリームパスタサラダ",
+        "product_price": 397,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100363/A95CE2471E17F10AEF8B4AB40B7789E5.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290078/chugoku/",
+        "product_name": "７プレミアム　ポテトチーズパン　２個入",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290078/1D1957E9BE50BC41411054FB99153A47.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290285/chugoku/",
+        "product_name": "７プレミアム　食卓にそのままフォカッチャ　１個入",
+        "product_price": 138,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290285/A86F288ABC30BD7A936DF7E1E64F2AD5.jpg",
+        "product_date": "2026.12.29"
+      }
+    ],
+    "prefecture_name": "中国"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/shikoku/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/044262/shikoku/",
+        "product_name": "牛焼肉めし（もち麦）",
+        "product_price": 505,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/044262/422E32FA52161241416E119465E7066B.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/shikoku/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/shikoku/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2026.12.31"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/052835/shikoku/",
+        "product_name": "チーズバーガー",
+        "product_price": 291,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/052835/E78BD42EDD1E4CE044072A0D6DF5D827.jpg",
+        "product_date": "2026.12.30"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/shikoku/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290078/shikoku/",
+        "product_name": "７プレミアム　ポテトチーズパン　２個入",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290078/1D1957E9BE50BC41411054FB99153A47.jpg",
+        "product_date": "2026.12.29"
+      }
+    ],
+    "prefecture_name": "四国"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/kyushu/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/kyushu/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/kyushu/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2026.12.31"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/kyushu/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/290078/kyushu/",
+        "product_name": "７プレミアム　ポテトチーズパン　２個入",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/290078/1D1957E9BE50BC41411054FB99153A47.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/304315/kyushu/",
+        "product_name": "ハムたまご揚げパン　",
+        "product_price": 203,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/304315/D1F3EF6FD8221507987A91BC242432C2.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/303849/kyushu/",
+        "product_name": "ちぎれる照り焼きチキンマヨネーズパン",
+        "product_price": 170,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/303849/1672B5F4E232D65B53E1F266DFB26007.jpg",
+        "product_date": "2026.12.29"
+      }
+    ],
+    "prefecture_name": "九州"
+  },
+  {
+    "prefecture_url": "https://www.sej.co.jp/products/a/thisweek/area/okinawa/",
+    "product_list": [
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042808/okinawa/",
+        "product_name": "しらす卵黄おむすび",
+        "product_price": 213,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042808/F73EF82657C41A35C2C047FB77349431.jpg",
+        "product_date": "2026.12.29"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/043048/okinawa/",
+        "product_name": "浜田酢豚＆チャーハン",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/043048/EBDB210F9CC1644CF138448E7C9328B7.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/042990/okinawa/",
+        "product_name": "浜田カレー",
+        "product_price": 645,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/042990/402BB2CF9BFA198089365FD804D91AC4.jpg",
+        "product_date": "2027.01.01"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/100341/okinawa/",
+        "product_name": "浜田麻婆豆腐　春雨入り",
+        "product_price": 537,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/100341/B08FF3F204FEEABC14117F4E39B10E27.jpg",
+        "product_date": "2027.01.02"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/480082/okinawa/",
+        "product_name": "チョイスプラスゼリー　ラムネ風味",
+        "product_price": 149,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/480082/F27DD0D1948E96F59DB7E5C1CF52A009.jpg",
+        "product_date": "2027.01.04"
+      },
+      {
+        "product_url": "https://www.sej.co.jp/products/a/item/115749/okinawa/",
+        "product_name": "パリパリ食感ショコラシフォン",
+        "product_price": 429,
+        "product_image": "https://img-afd.7api-01.dp1.sej.co.jp/item-image/115749/B330066C94A3D489C5858A248E84A8EE.jpg",
+        "product_date": "2026.12.29"
+      }
+    ],
+    "prefecture_name": "沖縄"
+  }
+]
